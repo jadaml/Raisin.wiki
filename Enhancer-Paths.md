@@ -57,7 +57,7 @@ User configuration files always checked first. The developer can choose whether 
 
 Microsoft changed the location of these user paths. In fact, they also changed some system paths.
 
-[From Wikipedia on environment variables][6], it seems, that %APPDATA%\*Company*\*App*\ is the best that can be used for configuration and custom data storage. On Windows Vista & 7, data could be stored in %LOCALAPPDATA%\*Company*\*App*\, however it is not set on XP (and earlier).
+[From Wikipedia on environment variables][6], it seems, that %APPDATA%\\*Company*\\*App*\ is the best that can be used for configuration and custom data storage. On Windows Vista & 7, data could be stored in %LOCALAPPDATA%\\*Company*\\*App*\\, however it is not set on XP (and earlier).
 
 ### Mac ###
 
