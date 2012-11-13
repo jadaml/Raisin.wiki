@@ -69,7 +69,7 @@ The Linux paths are environment variables defined by FreeDesktop.org as follows:
 
 | Env name | Default |
 | --: | :-- |
-| XDG_CONFIG_DIRS | *Undecided (The standard defines it as /etc/xdg)* |
+| XDG_CONFIG_DIRS | /etc *(The standard defines it as /etc/xdg)* |
 | XDG_CONFIG_HOME | ~/.config |
 | XDG_DATA_DIRS | /usr/local/share:/usr/share |
 | XDG_DATA_HOME | ~/.local/share |
