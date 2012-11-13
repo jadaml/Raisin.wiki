@@ -74,6 +74,9 @@ The Linux paths are environment variables defined by FreeDesktop.org as follows:
 | XDG_DATA_DIRS | /usr/local/share:/usr/share |
 | XDG_DATA_HOME | ~/.local/share |
 
+Other info on the topic (Linux Foundation FHS)
+[Variables A][5][Variables B (the relevant one)][6][configure.ac][7]
+
 ### Fall-back ###
 
 Fall-back values are always checked and always as a final attempt.
@@ -85,3 +88,7 @@ Fall-back values are always checked and always as a final attempt.
 [4]: https://developer.apple.com/library/mac/#documentation/Cocoa/Reference/Foundation/Miscellaneous/Foundation_Constants/Reference/reference.html#//apple_ref/c/tdef/NSSearchPathDirectory
 [5]: https://developer.apple.com/library/mac/#documentation/Cocoa/Reference/Foundation/Miscellaneous/Foundation_Constants/Reference/reference.html#//apple_ref/c/econst/NSAllDomainsMask
 [6]: http://en.wikipedia.org/wiki/Environment_variable
+
+[7]: http://www.gnu.org/software/automake/manual/html_node/Flag-Variables-Ordering.html
+[8]: http://www.gnu.org/prep/standards/html_node/Directory-Variables.html
+[9]: http://www.adp-gmbh.ch/misc/tools/configure/configure_in.html
