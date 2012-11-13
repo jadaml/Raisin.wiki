@@ -74,8 +74,10 @@ The Linux paths are environment variables defined by FreeDesktop.org as follows:
 | XDG_DATA_DIRS | /usr/local/share:/usr/share |
 | XDG_DATA_HOME | ~/.local/share |
 
-Other info on the topic (Linux Foundation FHS)
-[Variables A][5][Variables B (the relevant one)][6][configure.ac][7]
+*Other info on the topic (Linux Foundation FHS)*  
+[Variables A][5]  
+[Variables B (the relevant one)][6]  
+[configure.ac][7]
 
 ### Fall-back ###
 
