@@ -16,12 +16,12 @@ The selection of these characters not only made by need but also which character
 | Position in image | Ch | Mapped code-points | Description |
 | --: | :-: | :-- | :-- |
 | 0x79 | `⌫` | u232B | Delete to the left |
-| 0x80 | | ? | A character represents my digital artistic signature (signature that is used for art) "JÁL" |
-| 0x81 | | ? | Split orb |
-| 0x82 | | ? | An apple |
+| 0x80 | | uE001 | A character represents my digital artistic signature (signature that is used for art) "JÁL" |
+| 0x81 | | uE800 | Split orb |
+| 0x82 | | uEFFF, uF8FF | An apple |
 | 0x83 | `–` | u2013 | En-dash |
 | 0x84 | `—` | u2014 | Em-dash |
-| 0x85 | | ? | Tux |
+| 0x85 | | uE000 | Tux |
 | 0x86 | | - |Quarter-high block *Obsolete* |
 | 0x87 | | - |Half-high block *Obsolete* |
 | 0x88 | `‘` | u2018 | Left single quotation mark |
@@ -36,10 +36,10 @@ The selection of these characters not only made by need but also which character
 | 0x91 | `⇧` | u21E7 | Upward white key |
 | 0x92 | `•` | u2022 | Bullet |
 | 0x93 | `⌘` | u2318 | Place of interest sign |
-| 0x94 | | ? | Four planes |
+| 0x94 | | uE7FF | Four planes |
 | 0x95 | `⇪` | u21EA | Upward white arrow from bar |
-| 0x96 | | ? | Orange |
-| 0x97 | | ? | Green |
+| 0x96 | | uE7FD | Orange |
+| 0x97 | | uE7FE | Green |
 | 0x98 | `▸` | u25B8, u2192 | Black right-pointing small triangle |
 | 0x99 | `◂` | u25C2, u2190 | Black left-pointing small triangle |
 | 0x9A | `▴` | u25B4, u2191 | Black up-pointing small triangle |
@@ -48,8 +48,6 @@ The selection of these characters not only made by need but also which character
 | 0x9D | `�` | uFFFD | Replacement character |
 | 0x9E | `™` | u2122 | Trade nark sign |
 | 0x9F | `€` | u20AC | Euro sign |
-
-*Character mapping, that is marked with a* ? *mark, is already made. Will update it ASAP.*
 
 # More characters #
 
