@@ -16,12 +16,12 @@ The selection of these characters not only made by need but also which character
 | Position in image | Ch | Mapped code-points | Description |
 | --: | :-: | :-- | :-- |
 | 0x79 | `⌫` | u232B | Delete to the left |
-| 0x80 | | uE001 | A character represents my digital artistic signature (signature that is used for art) "JÁL" |
+| 0x80 | `[[images/jal.png]]` | uE001 | A character represents my digital artistic signature (signature that is used for art) "JÁL" |
 | 0x81 | | uE800 | Split orb |
 | 0x82 | `` | uEFFF, uF8FF | An apple |
 | 0x83 | `–` | u2013 | En-dash |
 | 0x84 | `—` | u2014 | Em-dash |
-| 0x85 | `` | uE000 | Tux |
+| 0x85 | `[[images/tux.png]]` | uE000 | Tux |
 | 0x86 | | - |Quarter-high block *Obsolete* |
 | 0x87 | | - |Half-high block *Obsolete* |
 | 0x88 | `‘` | u2018 | Left single quotation mark |
@@ -36,7 +36,7 @@ The selection of these characters not only made by need but also which character
 | 0x91 | `⇧` | u21E7 | Upward white key |
 | 0x92 | `•` | u2022 | Bullet |
 | 0x93 | `⌘` | u2318 | Place of interest sign |
-| 0x94 | | uE7FF | Four planes |
+| 0x94 | `[[images/tiles.png]]` | uE7FF | Four planes |
 | 0x95 | `⇪` | u21EA | Upward white arrow from bar |
 | 0x96 | | uE7FD | Orange |
 | 0x97 | | uE7FE | Green |
