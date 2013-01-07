@@ -18,7 +18,7 @@ The selection of these characters not only made by need but also which character
 | 0x79 | `⌫` | u232B | Delete to the left |
 | 0x80 | | uE001 | A character represents my digital artistic signature (signature that is used for art) "JÁL" |
 | 0x81 | | uE800 | Split orb |
-| 0x82 | | uEFFF, uF8FF | An apple |
+| 0x82 | `` | uEFFF, uF8FF | An apple |
 | 0x83 | `–` | u2013 | En-dash |
 | 0x84 | `—` | u2014 | Em-dash |
 | 0x85 | `` | uE000 | Tux |
