@@ -46,7 +46,7 @@ The selection of these characters not only made by need but also which character
 | 0x9B | `▾` | u25BE, u2193 | Black down-pointing small triangle |
 | 0x9C | `◆` | u25C6 | Black diamond |
 | 0x9D | `�` | uFFFD | Replacement character |
-| 0x9E | `™` | u2122 | Trade nark sign |
+| 0x9E | `™` | u2122 | Trade mark sign |
 | 0x9F | `€` | u20AC | Euro sign |
 
 # More characters #
