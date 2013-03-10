@@ -12,4 +12,4 @@ The version structure is &lsquo;{Major}.{Minor}[.{Revision}[ {Build#}.]] {Build}
 If the Major version is incremented Minor and Revision should be zeroed. If Minor version is zeroed, Revision should be zeroed.
 
 ## Tools ##
-Version incrementing is only needed when a change is made and published (to github), it is not needed to increment every time you do a build, however the version maybe needed for other resources&mdash;like in a resource file for Windows executable; or for Autotools for tarball and other kind of packages; and so on&mdash;there will be a [version incrementer tool](Version Incrementer) provided for that.
+Version incrementing is only needed when a change is made and published (to github), it is not needed to increment every time you do a build, however the version maybe needed for other resources&mdash;like in a resource file for Windows executable; or for Autotools for tarball and other kind of packages; and so on&mdash;there will be a [version incrementer tool](Version-Incrementer) provided for that.
