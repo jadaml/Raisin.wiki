@@ -16,14 +16,14 @@ The selection of these characters not only made by need but also which character
 | Position in image | Ch | Mapped code-points | Description |
 | --: | :-: | :-- | :-- |
 | 0x79 | `⌫` | u232B | Delete to the left |
-| 0x80 | `[[images/jal.png]]` | uE001 | A character represents my digital artistic signature (signature that is used for art) "JÁL" |
+| 0x80 | ![jal] | uE001 | A character represents my digital artistic signature (signature that is used for art) "JÁL" |
 | 0x81 | | uE800 | Split orb |
 | 0x82 | `` | uEFFF, uF8FF | An apple |
 | 0x83 | `–` | u2013 | En-dash |
 | 0x84 | `—` | u2014 | Em-dash |
-| 0x85 | `[[images/tux.png]]` | uE000 | Tux |
-| 0x86 | | - |Quarter-high block *Obsolete* |
-| 0x87 | | - |Half-high block *Obsolete* |
+| 0x85 | ![tux] | uE000 | Tux |
+| 0x86 | | - | Quarter-high block *Obsolete* |
+| 0x87 | | - | Half-high block *Obsolete* |
 | 0x88 | `‘` | u2018 | Left single quotation mark |
 | 0x89 | `’` | u2019 | Right single quotation mark |
 | 0x8A | `‚` | u201A | Single low-9 quotation mark |
@@ -36,7 +36,7 @@ The selection of these characters not only made by need but also which character
 | 0x91 | `⇧` | u21E7 | Upward white key |
 | 0x92 | `•` | u2022 | Bullet |
 | 0x93 | `⌘` | u2318 | Place of interest sign |
-| 0x94 | `[[images/tiles.png]]` | uE7FF | Four planes |
+| 0x94 | ![planes] | uE7FF | Four planes |
 | 0x95 | `⇪` | u21EA | Upward white arrow from bar |
 | 0x96 | | uE7FD | Orange |
 | 0x97 | | uE7FE | Green |
@@ -51,4 +51,10 @@ The selection of these characters not only made by need but also which character
 
 # More characters #
 
-Sugar won't stop with 352 characters. It is planned, that other characters could be supplied for Raisin as shared libraries, that will cover one or more UNICODE blocks. More character sets will be maintained here @ GitHub, but not needed to be redistributed for Raisin if not used.
+Sugar won't stop with 352 characters. It is planned, that other characters could be supplied for Raisin as shared libraries, that will cover one or more UNICODE blocks per library. More character sets will be maintained here @ GitHub, but not needed to be redistributed for Raisin if not used.
+
+
+
+   [jal]: images/jal.png
+   [tux]: images/tux.png
+   [planes]: images/tiles.png
