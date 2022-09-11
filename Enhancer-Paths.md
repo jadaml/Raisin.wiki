@@ -84,6 +84,7 @@ The Linux paths are environment variables defined by FreeDesktop.org as follows:
 Fall-back values are always checked and always as a final attempt.
 
 [^1]: See: [Apple Developer Library][1] and [StackOverflow][2]
+
 [1]: https://developer.apple.com/library/mac/#documentation/CoreFoundation/Reference/CFBundleRef/Reference/reference.html#//apple_ref/doc/uid/20001191
 [2]: http://stackoverflow.com/questions/7461318/getting-relative-paths-within-a-mac-app-bundle
 [3]: https://developer.apple.com/library/mac/#documentation/Cocoa/Reference/Foundation/Classes/NSFileManager_Class/Reference/Reference.html#//apple_ref/occ/instm/NSFileManager/URLForDirectory:inDomain:appropriateForURL:create:error:
